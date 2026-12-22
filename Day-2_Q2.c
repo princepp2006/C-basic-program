@@ -1,15 +1,16 @@
-//Q3: Write a program to calculate the area and perimeter of a rectangle given its length and breadth.
+//Q2: Write a program to input two numbers and display their sum, difference, product, and quotient.
 #include <stdio.h>
 
 int main() {
-    int length, breadth;
-    printf("Enter length and breadth of rectangle: ");
-    scanf("%d %d", &length, &breadth);
+    int num1, num2;
+    printf("enter two numbers: ");
+    scanf("%d %d", &num1, &num2);
 
-    int area = length * breadth;
-    int perimeter = 2 * (length + breadth);
-
-    printf("Area=%d, Perimeter=%d\n", area, perimeter);
+    printf("Sum=%d, Diff=%d, Product=%d, Quotient=%d\n", 
+           num1 + num2, 
+           num1 - num2, 
+           num1 * num2, 
+           num1 / num2);
 
     return 0;
 }
