@@ -1,7 +1,8 @@
 //Q7: Write a program to swap two numbers without using a third variable.
 #include <stdio.h>
 
-int main() {
+int main() 
+{
     int a, b;
     printf("Enter a,b: ");
     scanf("%d %d", &a, &b);

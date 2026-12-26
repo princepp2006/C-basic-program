@@ -13,4 +13,3 @@ int main() {
     printf("Area=%.2f, Circumference=%.2f\n", area, circumference);
 
     return 0;
-}
